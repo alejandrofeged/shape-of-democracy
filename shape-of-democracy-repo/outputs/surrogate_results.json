@@ -1,0 +1,94 @@
+{
+  "Colombia 2018 m-2": {
+    "election": "Colombia 2018",
+    "month_before": 2,
+    "lcc_V": 55,
+    "lcc_E": 385,
+    "observed": {
+      "modularity": 0.3663276947065312,
+      "efficiency": 0.624691358024691,
+      "lambda2": 0.4889615698673687,
+      "beta2": 57
+    },
+    "n_surrogates": 1000,
+    "regression": {
+      "coef_intercept": -1599.0136615732893,
+      "coef_modularity": -10.162217928046175,
+      "coef_efficiency": 2580.796410668528,
+      "coef_lambda2": 0.15671652670727623,
+      "R_squared": 0.13761580150889174,
+      "residual_variance": 36.97813320096517,
+      "residual_sd": 6.080964824841956
+    },
+    "beta2_summary": {
+      "mean": 16.382,
+      "sd": 6.548202421653973,
+      "min": 3,
+      "max": 47
+    },
+    "matched_pair": {
+      "surrogate_i": 734,
+      "surrogate_j": 619,
+      "trio_distance_zscored": 0.7183265723725959,
+      "trio_i": {
+        "modularity": 0.15613762860516106,
+        "efficiency": 0.6282828282828283,
+        "lambda2": 0.5824094620773225,
+        "beta2": 47
+      },
+      "trio_j": {
+        "modularity": 0.1381244729296677,
+        "efficiency": 0.6281705948372613,
+        "lambda2": 0.5917382360990656,
+        "beta2": 8
+      },
+      "beta2_gap": 39
+    }
+  },
+  "Canada 2021 m-1": {
+    "election": "Canada 2021",
+    "month_before": 1,
+    "lcc_V": 55,
+    "lcc_E": 487,
+    "observed": {
+      "modularity": 0.411890341005809,
+      "efficiency": 0.6418630751964062,
+      "lambda2": 0.27029343824814944,
+      "beta2": 0
+    },
+    "n_surrogates": 1000,
+    "regression": {
+      "coef_intercept": 19.176270423746697,
+      "coef_modularity": -0.7367986787095084,
+      "coef_efficiency": -28.019394908834858,
+      "coef_lambda2": -0.2810563347408008,
+      "R_squared": 0.0031680986122877286,
+      "residual_variance": 0.4713498192372578,
+      "residual_sd": 0.6865492110819572
+    },
+    "beta2_summary": {
+      "mean": 0.425,
+      "sd": 0.6876393297709548,
+      "min": 0,
+      "max": 4
+    },
+    "matched_pair": {
+      "surrogate_i": 3,
+      "surrogate_j": 663,
+      "trio_distance_zscored": 0.2300225312290682,
+      "trio_i": {
+        "modularity": 0.10325337628442166,
+        "efficiency": 0.6602693602693598,
+        "lambda2": 0.6912224086973893,
+        "beta2": 0
+      },
+      "trio_j": {
+        "modularity": 0.1033883011692085,
+        "efficiency": 0.660157126823793,
+        "lambda2": 0.6872878763236842,
+        "beta2": 4
+      },
+      "beta2_gap": 4
+    }
+  }
+}

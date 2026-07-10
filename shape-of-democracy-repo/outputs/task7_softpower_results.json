@@ -1,0 +1,160 @@
+{
+  "portland_index_source": "https://portland-communications.com/publications/a-global-ranking-of-soft-power-2019/",
+  "n": 24,
+  "spearman_rho": 0.3697260027882483,
+  "asymptotic_p": 0.07536914798168139,
+  "permutation_p": 0.0766,
+  "bootstrap_ci_low": -0.14130099000011287,
+  "bootstrap_ci_high": 0.7605969597254874,
+  "top25_only": {
+    "n": 14,
+    "spearman_rho": 0.5296703296703297,
+    "p": 0.05141659813787076
+  },
+  "per_country_table": [
+    {
+      "country": "FRA",
+      "portland_rank": 1,
+      "portland_score": 30,
+      "topo_cycle_months": 533
+    },
+    {
+      "country": "GBR",
+      "portland_rank": 2,
+      "portland_score": 29,
+      "topo_cycle_months": 768
+    },
+    {
+      "country": "DEU",
+      "portland_rank": 3,
+      "portland_score": 28,
+      "topo_cycle_months": 525
+    },
+    {
+      "country": "USA",
+      "portland_rank": 4,
+      "portland_score": 27,
+      "topo_cycle_months": 1818
+    },
+    {
+      "country": "CAN",
+      "portland_rank": 5,
+      "portland_score": 26,
+      "topo_cycle_months": 252
+    },
+    {
+      "country": "AUS",
+      "portland_rank": 6,
+      "portland_score": 25,
+      "topo_cycle_months": 277
+    },
+    {
+      "country": "CHE",
+      "portland_rank": 7,
+      "portland_score": 24,
+      "topo_cycle_months": 25
+    },
+    {
+      "country": "JPN",
+      "portland_rank": 8,
+      "portland_score": 23,
+      "topo_cycle_months": 222
+    },
+    {
+      "country": "SWE",
+      "portland_rank": 9,
+      "portland_score": 22,
+      "topo_cycle_months": 13
+    },
+    {
+      "country": "NLD",
+      "portland_rank": 10,
+      "portland_score": 21,
+      "topo_cycle_months": 12
+    },
+    {
+      "country": "ITA",
+      "portland_rank": 12,
+      "portland_score": 19,
+      "topo_cycle_months": 229
+    },
+    {
+      "country": "ESP",
+      "portland_rank": 14,
+      "portland_score": 17,
+      "topo_cycle_months": 149
+    },
+    {
+      "country": "FIN",
+      "portland_rank": 15,
+      "portland_score": 16,
+      "topo_cycle_months": 8
+    },
+    {
+      "country": "NZL",
+      "portland_rank": 16,
+      "portland_score": 15,
+      "topo_cycle_months": 18
+    },
+    {
+      "country": "BEL",
+      "portland_rank": 17,
+      "portland_score": 14,
+      "topo_cycle_months": 12
+    },
+    {
+      "country": "IRL",
+      "portland_rank": 19,
+      "portland_score": 12,
+      "topo_cycle_months": 75
+    },
+    {
+      "country": "KOR",
+      "portland_rank": 20,
+      "portland_score": 11,
+      "topo_cycle_months": 144
+    },
+    {
+      "country": "BRA",
+      "portland_rank": 23,
+      "portland_score": 8,
+      "topo_cycle_months": 6
+    },
+    {
+      "country": "POL",
+      "portland_rank": 24,
+      "portland_score": 7,
+      "topo_cycle_months": 56
+    },
+    {
+      "country": "GRC",
+      "portland_rank": 25,
+      "portland_score": 6,
+      "topo_cycle_months": 56
+    },
+    {
+      "country": "ISR",
+      "portland_rank": 26,
+      "portland_score": 5,
+      "topo_cycle_months": 208
+    },
+    {
+      "country": "TUR",
+      "portland_rank": 28,
+      "portland_score": 3,
+      "topo_cycle_months": 251
+    },
+    {
+      "country": "MEX",
+      "portland_rank": 29,
+      "portland_score": 2,
+      "topo_cycle_months": 23
+    },
+    {
+      "country": "CHN",
+      "portland_rank": 30,
+      "portland_score": 1,
+      "topo_cycle_months": 843
+    }
+  ]
+}

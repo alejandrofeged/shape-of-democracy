@@ -1,0 +1,136 @@
+{
+  "full_set": {
+    "n": 14,
+    "spearman_rho": 0.5248099270176356,
+    "asymptotic_p": 0.053998367823613516,
+    "permutation_p": 0.0565,
+    "bootstrap_ci_low": -0.06413084439181892,
+    "bootstrap_ci_high": 0.8849168639567598,
+    "n_permutations": 10000,
+    "n_bootstrap_usable": 10000
+  },
+  "parties_only": {
+    "n": 7,
+    "spearman_rho": 0.42857142857142866,
+    "asymptotic_p": 0.337368311085824
+  },
+  "candidates_only": {
+    "n": 7,
+    "spearman_rho": 0.7748062179181807,
+    "asymptotic_p": 0.04076946252042033
+  },
+  "per_election_table": [
+    {
+      "election": "Argentina 2019",
+      "unit": "candidate",
+      "n_named": 6,
+      "residuals_stripped": "none",
+      "N_LT": 2.502,
+      "peak_beta2": 1
+    },
+    {
+      "election": "Belarus 2020",
+      "unit": "candidate",
+      "n_named": 5,
+      "residuals_stripped": "Against all",
+      "N_LT": 1.361,
+      "peak_beta2": 2
+    },
+    {
+      "election": "Benin 2021",
+      "unit": "candidate",
+      "n_named": 3,
+      "residuals_stripped": "none",
+      "N_LT": 1.319,
+      "peak_beta2": 0
+    },
+    {
+      "election": "Colombia 2018",
+      "unit": "candidate",
+      "n_named": 8,
+      "residuals_stripped": "Blank votes",
+      "N_LT": 3.447,
+      "peak_beta2": 57
+    },
+    {
+      "election": "Egypt 2018",
+      "unit": "candidate",
+      "n_named": 2,
+      "residuals_stripped": "none",
+      "N_LT": 1.06,
+      "peak_beta2": 1
+    },
+    {
+      "election": "Mexico 2018",
+      "unit": "candidate",
+      "n_named": 4,
+      "residuals_stripped": "none",
+      "N_LT": 2.598,
+      "peak_beta2": 25
+    },
+    {
+      "election": "South Korea 2017",
+      "unit": "candidate",
+      "n_named": 5,
+      "residuals_stripped": "none",
+      "N_LT": 3.523,
+      "peak_beta2": 17
+    },
+    {
+      "election": "Albania 2021",
+      "unit": "party",
+      "n_named": 5,
+      "residuals_stripped": "none",
+      "N_LT": 2.511,
+      "peak_beta2": 5
+    },
+    {
+      "election": "Armenia 2021",
+      "unit": "party",
+      "n_named": 13,
+      "residuals_stripped": "none",
+      "N_LT": 2.772,
+      "peak_beta2": 17
+    },
+    {
+      "election": "Canada 2021",
+      "unit": "party",
+      "n_named": 7,
+      "residuals_stripped": "none",
+      "N_LT": 3.833,
+      "peak_beta2": 0
+    },
+    {
+      "election": "Germany 2021",
+      "unit": "party",
+      "n_named": 8,
+      "residuals_stripped": "none",
+      "N_LT": 6.241,
+      "peak_beta2": 27
+    },
+    {
+      "election": "Malaysia 2018",
+      "unit": "party",
+      "n_named": 6,
+      "residuals_stripped": "none",
+      "N_LT": 2.848,
+      "peak_beta2": 3
+    },
+    {
+      "election": "Spain 2019 Apr",
+      "unit": "party",
+      "n_named": 9,
+      "residuals_stripped": "none",
+      "N_LT": 5.778,
+      "peak_beta2": 7
+    },
+    {
+      "election": "Thailand 2019",
+      "unit": "party",
+      "n_named": 6,
+      "residuals_stripped": "none",
+      "N_LT": 5.518,
+      "peak_beta2": 6
+    }
+  ]
+}
