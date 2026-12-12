@@ -1,10 +1,10 @@
 <p align="center"><img src="assets/banner.svg" alt="The shape of democracy: two topological instances of political fragmentation" width="100%"></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-manuscript-6B3E75?style=flat-square" alt="status: manuscript">
-  <img src="https://img.shields.io/badge/data-Twitter%20elections%20%C2%B7%20GDELT-6B3E75?style=flat-square" alt="data: Twitter election corpus and GDELT">
-  <img src="https://img.shields.io/badge/python-3.10-6B3E75?style=flat-square" alt="python 3.10">
-  <a href="shape-of-democracy-repo/LICENSE"><img src="https://img.shields.io/badge/license-MIT%20code%20%C2%B7%20CC%20BY%204.0%20data-6B3E75?style=flat-square" alt="license: MIT for code, CC BY 4.0 for derived data"></a>
+  <img src="https://img.shields.io/badge/status-manuscript-000000?style=flat-square" alt="status: manuscript">
+  <img src="https://img.shields.io/badge/data-Twitter%20elections%20%C2%B7%20GDELT-000000?style=flat-square" alt="data: Twitter election corpus and GDELT">
+  <img src="https://img.shields.io/badge/python-3.10-000000?style=flat-square" alt="python 3.10">
+  <a href="shape-of-democracy-repo/LICENSE"><img src="https://img.shields.io/badge/license-MIT%20code%20%C2%B7%20CC%20BY%204.0%20data-000000?style=flat-square" alt="license: MIT for code, CC BY 4.0 for derived data"></a>
 </p>
 
 Common polarization measures (modularity, global efficiency, the Fiedler value λ₂) are computed from a network's edges alone, so they cannot see interaction among three or more groups at once. This project computes persistent homology on Twitter mention networks from the election corpus of Cárdenas-Sánchez et al. (2022) and on the GDELT country-to-country event network (January 2020 to May 2026), then tests what it finds against a degree-preserving null, against the spectral measures themselves, and across distance metrics. The electoral signal survives the null but depends on the metric; the international signal is a clear cooperation-conflict asymmetry with two explanations the data cannot yet separate.
@@ -125,3 +125,6 @@ Data: the sixteen-series Twitter corpus of Cárdenas-Sánchez et al. (2022), mad
 Code: MIT ([`shape-of-democracy-repo/LICENSE`](shape-of-democracy-repo/LICENSE)). Derived data (aggregates and analysis outputs): CC BY 4.0. Upstream corpora keep their own terms; the Twitter corpus is not redistributed here.
 
 Contact: Alejandro Feged-Rivadeneira, Tecnológico de Monterrey, `alejandrofeged@tec.mx`.
+
+<p><img src="https://raw.githubusercontent.com/alejandrofeged/alejandrofeged/main/assets/remolinos-banda.jpg" alt="" width="100%"></p>
+<p align="center">Part of <a href="https://github.com/alejandrofeged">github.com/alejandrofeged</a> · <a href="https://alejandrofeged.netlify.app/">alejandrofeged.netlify.app</a></p>
